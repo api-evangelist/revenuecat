@@ -95,7 +95,35 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Revenuecat Agentic Access](https://apis.io/agentic-access/revenuecat/revenuecat-agentic-access/)
+- [RevenueCat Agentic Access](https://apis.io/agentic-access/revenuecat/revenuecat-agentic-access/)
+
+#### JSON Schema (17)
+
+The data models the API reads and writes.
+
+- [App](https://apis.io/schemas/revenuecat/revenuecat-app/)
+- [AppList](https://apis.io/schemas/revenuecat/revenuecat-app-list/)
+- [Customer](https://apis.io/schemas/revenuecat/revenuecat-customer/)
+- [CustomerList](https://apis.io/schemas/revenuecat/revenuecat-customer-list/)
+- [Entitlement](https://apis.io/schemas/revenuecat/revenuecat-entitlement/)
+- [EntitlementList](https://apis.io/schemas/revenuecat/revenuecat-entitlement-list/)
+- [OfferingListV2](https://apis.io/schemas/revenuecat/revenuecat-offering-list-v2/)
+- [OfferingV2](https://apis.io/schemas/revenuecat/revenuecat-offering-v2/)
+- [OfferingsResponse](https://apis.io/schemas/revenuecat/revenuecat-offerings-response/)
+- [Package](https://apis.io/schemas/revenuecat/revenuecat-package/)
+- [PackageList](https://apis.io/schemas/revenuecat/revenuecat-package-list/)
+- [Product](https://apis.io/schemas/revenuecat/revenuecat-product/)
+- [ProductList](https://apis.io/schemas/revenuecat/revenuecat-product-list/)
+- [ProjectList](https://apis.io/schemas/revenuecat/revenuecat-project-list/)
+- [ReceiptRequest](https://apis.io/schemas/revenuecat/revenuecat-receipt-request/)
+- [SubscriberAttributesRequest](https://apis.io/schemas/revenuecat/revenuecat-subscriber-attributes-request/)
+- [SubscriberResponse](https://apis.io/schemas/revenuecat/revenuecat-subscriber-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Revenuecat Context](https://apis.io/jsonld/revenuecat/revenuecat-context/)
 
 #### Collections (12)
 
@@ -114,30 +142,52 @@ Postman and Open Collection request collections.
 - [RevenueCat REST Apps Purchases API](https://apis.io/collections/revenuecat/open-revenuecat-purchases-api/)
 - [RevenueCat REST Apps Subscribers API](https://apis.io/collections/revenuecat/open-revenuecat-subscribers-api/)
 
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RevenueCat Apps Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-apps-api-phrasing-overlay/)
+- [RevenueCat Customers Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-customers-api-phrasing-overlay/)
+- [RevenueCat Entitlements V1 Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-entitlements-v1-api-phrasing-overlay/)
+- [RevenueCat Entitlements V2 Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-entitlements-v2-api-phrasing-overlay/)
+- [RevenueCat Offerings V1 Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-offerings-v1-api-phrasing-overlay/)
+- [RevenueCat Offerings V2 Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-offerings-v2-api-phrasing-overlay/)
+- [RevenueCat Packages Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-packages-api-phrasing-overlay/)
+- [RevenueCat Products Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-products-api-phrasing-overlay/)
+- [RevenueCat Projects Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-projects-api-phrasing-overlay/)
+- [RevenueCat Purchases Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-purchases-api-phrasing-overlay/)
+- [RevenueCat Subscribers Api Phrasing Overlay](https://apis.io/overlays/revenuecat/revenuecat-subscribers-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RevenueCat API Rules](https://apis.io/rules/revenuecat/revenuecat-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Revenuecat Authentication](https://apis.io/security/revenuecat/revenuecat-authentication/)
-- [Revenuecat Domain Security](https://apis.io/security/revenuecat/revenuecat-domain-security/)
+- [RevenueCat Authentication](https://apis.io/security/revenuecat/revenuecat-authentication/)
+- [RevenueCat Domain Security](https://apis.io/security/revenuecat/revenuecat-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Revenuecat Plans Pricing](https://apis.io/plans/revenuecat/revenuecat-plans-pricing/)
+- [RevenueCat Plans Pricing](https://apis.io/plans/revenuecat/revenuecat-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Revenuecat Rate Limits](https://apis.io/rate-limits/revenuecat/revenuecat-rate-limits/)
+- [RevenueCat Rate Limits](https://apis.io/rate-limits/revenuecat/revenuecat-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Revenuecat Finops](https://apis.io/finops/revenuecat/revenuecat-finops/)
+- [RevenueCat Finops](https://apis.io/finops/revenuecat/revenuecat-finops/)
 
 ## Where to find this API
 
@@ -145,23 +195,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.revenuecat.com/)
 - [Documentation](https://www.revenuecat.com/docs)
+- [Getting started](https://www.revenuecat.com/docs/getting-started/installation)
+- [API reference](https://www.revenuecat.com/docs/api-v2)
+- [Pricing](https://www.revenuecat.com/pricing)
+- [Changelog](https://www.revenuecat.com/changelog)
 - [Blog](https://www.revenuecat.com/blog/rss.xml)
+- [Terms of service](https://www.revenuecat.com/terms)
+- [Privacy policy](https://www.revenuecat.com/privacy)
 - [GitHub](https://github.com/RevenueCat)
+- [Status](https://status.revenuecat.com)
 
 ## API Evangelist rating
 
-**Kin Score 26.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 45.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 50.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 22.1** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -184,8 +241,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/revenuecat/](https://apis.io/providers/revenuecat/).
 
