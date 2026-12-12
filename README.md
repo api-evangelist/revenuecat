@@ -91,6 +91,12 @@ Everything profiled for RevenueCat is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Revenuecat Webhooks](https://apis.io/asyncapis/revenuecat/revenuecat-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -198,6 +204,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://www.revenuecat.com/docs/getting-started/installation)
 - [API reference](https://www.revenuecat.com/docs/api-v2)
 - [Pricing](https://www.revenuecat.com/pricing)
+- [Sign up](https://app.revenuecat.com/signup)
 - [Changelog](https://www.revenuecat.com/changelog)
 - [Blog](https://www.revenuecat.com/blog/rss.xml)
 - [Terms of service](https://www.revenuecat.com/terms)
